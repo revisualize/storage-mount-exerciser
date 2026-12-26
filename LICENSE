@@ -7,16 +7,23 @@ sample of the author's work. It is NOT open-source software.
 
 PERMITTED
   - Viewing and reading the source in this repository.
+  - Cloning or downloading this repository, copying its script into a lab
+    of your own, and running its code there, as the project page and its
+    README describe, including the copies and file changes those steps
+    make, mounting a share of your own, and writing and removing its test
+    files on that share.
+    The project page is
+    https://revisualized.com/projects/storage-mount-exerciser .
 
 NOT PERMITTED without the author's prior written permission
   - Copying, reproducing, or redistributing the code, in whole or in part.
-  - Using the code, or any substantial portion of it, in any project,
-    product, or service, whether commercial or non-commercial.
+  - Using the code, or any substantial portion of it, in any other
+    project, product, or service, whether commercial or non-commercial.
   - Modifying the code or creating derivative works from it.
   - Removing or altering the authorship, copyright, or origin notices.
 
 No license to any intellectual property is granted, express or implied,
-beyond the limited right to view the source as published here.
+beyond the limited rights listed under PERMITTED.
 
 The author's articles and projects are at https://revisualized.com .
 
